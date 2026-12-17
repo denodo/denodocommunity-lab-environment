@@ -1,0 +1,9 @@
+station_id,station_name,city,district,dock_capacity,active_bikes
+ST_01,Central Plaza,Chicago,Downtown,24,20
+ST_02,Harbor Walk,Chicago,Lakefront,30,25
+ST_03,Millennium Hub,Chicago,Downtown,28,22
+ST_04,Lincoln Park Gate,Chicago,Northside,20,16
+ST_05,Congress Ave,Austin,Downtown,22,18
+ST_06,Lady Bird Trail,Austin,South Congress,26,21
+ST_07,Back Bay Station,Boston,Back Bay,24,19
+ST_08,Harvard Square,Boston,Cambridge,25,20

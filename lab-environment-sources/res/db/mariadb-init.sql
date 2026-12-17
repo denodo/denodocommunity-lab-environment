@@ -86,4 +86,22 @@ source /mnt/schemas/tutorial/tutorial_weather_mariadb_tables.sql
 LOAD DATA LOCAL INFILE '/mnt/data/tutorial/weather/weather_test.csv'  INTO TABLE weather_test  FIELDS TERMINATED BY ',' ignore 1 lines;
 LOAD DATA LOCAL INFILE '/mnt/data/tutorial/weather/weather_train.csv' INTO TABLE weather_train FIELDS TERMINATED BY ',' ignore 1 lines;
 
-GRANT ALL PRIVILEGES ON weather.* TO 'uweather'@'%'
+GRANT ALL PRIVILEGES ON weather.* TO 'uweather'@'%';
+FLUSH PRIVILEGES;
+
+-- ----------------------
+-- MOBILITY (veloce) dataset
+-- ----------------------
+CREATE DATABASE mobility;
+USE mobility;
+
+source /mnt/schemas/mobility/m_mariadb_tables.sql
+
+LOAD DATA LOCAL INFILE '/mnt/data/mobility/dim_date.csv'  INTO TABLE dim_date    FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' ignore 1 lines;
+LOAD DATA LOCAL INFILE '/mnt/data/mobility/invoices.csv'  INTO TABLE invoices    FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' ignore 1 lines;
+LOAD DATA LOCAL INFILE '/mnt/data/mobility/plan.csv'      INTO TABLE dim_plan    FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' ignore 1 lines;
+LOAD DATA LOCAL INFILE '/mnt/data/mobility/rider.csv'     INTO TABLE dim_rider   FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' ignore 1 lines;
+LOAD DATA LOCAL INFILE '/mnt/data/mobility/station.csv'   INTO TABLE dim_station FIELDS TERMINATED BY ',' LINES TERMINATED BY '\n' ignore 1 lines;
+
+GRANT ALL PRIVILEGES ON mobility.* TO 'denodo'@'%';
+FLUSH PRIVILEGES;

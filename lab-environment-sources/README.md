@@ -64,7 +64,7 @@ Each directory has the files for the specific data source:
 | Data source | Vendor | Data sets | Path |
 | ----------- | ----------- | ----------- | ----------- | 
 | database | PostgreSQL | tpc_ds, human_resources, website_sys, historical_orders, bank | [db/postgresql-init.sql](res/db/postgresql-init.sql) |
-| database | MariaDB | tpc_ds, calltracking, sales (tutorial), crm | [db/mariadb-init.sql](res/db/mariadb-init.sql) |
+| database | MariaDB | tpc_ds, calltracking, sales (tutorial), crm, mobility | [db/mariadb-init.sql](res/db/mariadb-init.sql) |
 | vector database | PG Vector | bank, gallery | [db/pgvector-init.sql](res/db/pgvector-init.sql) |
 | denodo monitor logs | Denodo | vdp-queries, vdp-queryblocks | [denodo-monitor/logs/](res/denodo/files/tools/monitor/denodo-monitor/logs/) |
 | Binary files | MS Excel | invoices, marketing promotions, zipcodes | [files/excel/](res/files/excel/) |

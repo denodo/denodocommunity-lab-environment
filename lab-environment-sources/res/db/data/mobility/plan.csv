@@ -1,0 +1,6 @@
+plan_id,plan_name,billing_cycle,monthly_fee
+PLN_FREE,Pay-As-You-Go,,0
+PLN_STD,Commuter Monthly,Monthly,29
+PLN_PRO,Unlimited Plus,Monthly,59
+PLN_STU,Campus Pass,Monthly,15
+PLN_WKND,Weekend Explorer,Monthly,19
